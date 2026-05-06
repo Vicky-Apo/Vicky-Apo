@@ -18,7 +18,7 @@ Full-stack developer and DevOps learner. I build web apps, CLI tools, and networ
 
 ## Stack
 
-**Languages:** Go, JavaScript (ES6+), SQL, Bash  
+**Languages:** Go, JavaScript (ES6+), Rust, SQL, Bash  
 **Backend:** REST APIs, GraphQL, TCP networking, JWT, OAuth  
 **Frontend:** Vanilla JS, Next.js, SVG, HTML/CSS  
 **Databases:** PostgreSQL, SQLite  
